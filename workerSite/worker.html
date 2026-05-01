@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Dashboard</title>
+    
+    <link rel="stylesheet" href="worker.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+   
+    
+</head>
+<body>
+
+   
+    <nav class="navbar">
+        <a class="logo" href="#">
+            <img src="./assets/image/home.jpg" style="width: 100px; height: 75px;" alt="Home Assists">
+        </a>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">How it Works</a>
+            <a href="#">About</a>
+           
+            <a href="#" class="btn btn-primary">Logout</a>
+        </div>
+    </nav>
+
+    
+    <div class="main-container">
+    
+
+                <div class="side-nav">
+    <div class="nav-options">
+
+        
+        <div class="side-header">
+            <img src="assets/image/download.jpg" alt="user">
+            <h3>Usman Ali</h3>
+            <p>Carpenter • Pro Worker</p>
+        </div>
+
+        <hr>
+
+        <ul>
+            <li><i class="fa-solid fa-house"></i><a href="#">Dashboard</a></li>
+            <li><i class="fa-solid fa-calendar-check"></i><a href="#">Bookings</a></li>
+            <li><i class="fa-solid fa-screwdriver-wrench"></i><a href="#">My Services</a></li>
+            <li><i class="fa-solid fa-money-bill-trend-up"></i><a href="#">Earnings</a></li>
+            <li><i class="fa-solid fa-wallet"></i><a href="#">Wallet</a></li>
+            <li><i class="fa-solid fa-chart-line"></i><a href="#">Analytics</a></li>
+            <li><i class="fa-solid fa-star"></i><a href="#">Reviews</a></li>
+            <li><i class="fa-solid fa-user"></i><a href="#">Profile</a></li>
+            <li><i class="fa-solid fa-toggle-on"></i><a href="#">Availability</a></li>
+            <li><i class="fa-solid fa-crown"></i><a href="#">Subscriptions</a></li>
+            <li><i class="fa-solid fa-circle-question"></i><a href="#">Help & Support</a></li>
+        </ul>
+
+        <!-- BOTTOM STATUS + LOGOUT -->
+        <div class="side-bottom">
+            <div class="status-box">
+                <span class="dot"></span>
+                <p>Online</p>
+            </div>
+
+            <button class="log">Logout</button>
+        </div>
+
+    </div>
+</div>
+        <div class="main-section">
+            <div class="head">
+                <h1>Worker Dashboard</h1>
+                <div class="tgl-btn">
+                    <label class="toggle">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                        <span class="status"></span>
+                    </label>
+                </div>
+                <div class="workker">
+                    <img src="assets/image/download.jpg" alt="" height="80px" class="worker">
+                    <div class="Worker-little-about">
+                        <h3 class="worker-name">Usman Ali</h3>
+                        <p class="worker-profession">Carpenter</p>
+                    </div>
+                </div>  
+            </div>
+
+            <div class="main-body">
+                <div class="main-sec">
+                    <div class="up-4">
+                        <div class="m-4 earn"> 
+                            <h3>Total Earnings</h3>
+                            <h1>Rs.45,630</h1>
+                            <h4>This Month</h4>
+                        </div>
+                        <div class="m-4 job">
+                            <h3>Completed Jobs</h3>
+                            <h1>32</h1>
+                            <h4>This Month</h4>
+                        </div>
+                        <div class="m-3 rating">
+                            <h3>Rating</h3>
+                            <h1>4.8</h1>
+                            <h4>(120 Reviews)</h4>
+                        </div>
+                        <div class="m-4 wallet">
+                            <h3>Wallet</h3>
+                            <h1>Coming Soon..</h1>
+                        </div>
+                    </div>
+
+                    <div class="down-4">
+                        <div class="sec upcoming-bookings">
+                            <h3>UpComing Bookings <span>View all</span></h3>
+                            <div class="clients">
+                                <div class="img">
+                                    <img src="assets/image/download.jpg" height="80px">
+                                </div>
+                                <div class="type">
+                                    <p class="details">Today,10.00AM</p>
+                                    <h3>Plumbing-Pipe Leakage</h3>
+                                    <p class="details">Ali Raza</p>
+                                    <p class="details">DHA Phase 5,Karachi</p>
+                                </div>
+                            </div>
+                            <div class="clients">
+                                <div class="img">
+                                    <img src="assets/image/download.jpg" height="80px">
+                                </div>
+                                <div class="type">
+                                    <p class="details">Today,2.00PM</p>
+                                    <h3>Bathroom Installation</h3>
+                                    <p class="details">Malik Zubair</p>
+                                    <p class="details">Johar Town,Karachi</p>
+                                </div>
+                            </div>
+                            <div class="clients">
+                                <div class="img">
+                                    <img src="assets/image/download.jpg" height="80px">
+                                </div>
+                                <div class="type">
+                                    <p class="details">Tommorow,11.00AM</p>
+                                    <h3>Water Tank Cleaning</h3>
+                                    <p class="details">Hasan Raza</p>
+                                    <p class="details">Behria Town,Karachi</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sec overview">
+                            <div class="card">
+                                <div class="header">
+                                    <div class="title">Earnings Overview</div>
+                                    <select class="dropdown">
+                                        <option>This Month</option>
+                                        <option>Last Month</option>
+                                        <option>This Quarter</option>
+                                        <option>This Year</option>
+                                    </select>
+                                </div>
+                                <div class="chart-container">
+                                    <canvas id="earningsChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sec recent">
+                            <h2>Recent Jobs</h2>
+                            <div class="jobs">
+                                <div class="typee">
+                                    <h3>Fix Kitchen Pipe</h3>
+                                    <p class="details">Ali Raza</p>
+                                    <p class="details">Rs.1,200</p>
+                                </div>
+                                <div class="completed">
+                                    <h4>Completed</h4>
+                                </div>
+                            </div>
+                            <div class="jobs">
+                                <div class="typee">
+                                    <h3>Install Water Pump</h3>
+                                    <p class="details">Shahid Ali</p>
+                                    <p class="details">Rs.2,500</p>
+                                </div>
+                                <div class="completed">
+                                    <h4>Completed</h4>
+                                </div>
+                            </div>
+                            <div class="jobs">
+                                <div class="typee">
+                                    <h3>Bathroom Leakage</h3>
+                                    <p class="details">Haseeb Bashir</p>
+                                    <p class="details">Rs.1,800</p>
+                                </div>
+                                <div class="completed">
+                                    <h4>Completed</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sec subscription">
+                            <h3>Premium Plan</h3>
+                            <p class="detail">Active until 15 July 2026</p>
+                            <p class="detail">Unlimited Job Requests</p>
+                            <p class="detail">Higher Ranking</p>
+                            <p class="detail">Priority Support</p>
+                            <p class="detail">Analytics Dashboard</p>
+                            <button class="manage">
+                                <h4>Manage Plan</h4>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="side-sec">
+                    <h2>ESCROW PAYMENT FLOW</h2>
+                    <div class="boxes">
+                        <div class="b-1">
+                            <div class="img">
+                                <img src="assets/image/1.PNG" alt="">
+                            </div>
+                            <div class="write">
+                                <h4>1. Customer Books a Service</h4>
+                                <p class="details">Customer Pays The Platform</p>
+                            </div>
+                        </div>
+                        <div class="b-1">
+                            <div class="img">
+                                <img src="assets/image/2.PNG" alt="">
+                            </div>
+                            <div class="write">
+                                <h4>2. Payment held in Escrow</h4>
+                                <p class="details">Platform Holds The Payment Securely</p>
+                            </div>
+                        </div>
+                        <div class="b-1">
+                            <div class="img">
+                                <img src="assets/image/3.PNG" alt="">
+                            </div>
+                            <div class="write">
+                                <h4>3. Job Completed</h4>
+                                <p class="details">Customer Confirms The Job Completion</p>
+                            </div>
+                        </div>
+                        <div class="b-1">
+                            <div class="img">
+                                <img src="assets/image/4.PNG" alt="">
+                            </div>
+                            <div class="write">
+                                <h4>4. Platform Releases Payment</h4>
+                                <p class="details">Payment Released to worker after deducting commission</p>
+                            </div>
+                        </div>
+                        <div class="b-1">
+                            <div class="img">
+                                <img src="assets/image/5.PNG" alt="">
+                            </div>
+                            <div class="write">
+                                <h4>5. Commission Earned</h4>
+                                <p class="details">Platform Earns Commission from the transaction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+            <footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- LOGO + ABOUT -->
+    <div class="footer-col">
+      <img class="dmg" src="assets/image/logo.png" height="130px" alt="">
+      <p>Your trusted platform to find verified home service professionals anytime, anywhere.</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#">Plumbing</a>
+      <a href="#">Electrician</a>
+      <a href="#">Cleaning</a>
+      <a href="#">AC Repair</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: support@homeassist.com</p>
+      <p>Phone: +92 300 1234567</p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2025 HomeAssist | All Rights Reserved</p>
+  </div>
+
+</footer>
+    <script src="worker.js"></script>
+</body>
+</html>

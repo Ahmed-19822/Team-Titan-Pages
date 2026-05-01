@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+</head>
+<link rel="stylesheet" href="chat.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<body>
+        <nav class="navbar">
+        <a class="logo" href="#">
+            <img src="./assets/image/home.jpg" style="width: 100px; height: 75px;" alt="Home Assists">
+        </a>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">How it Works</a>
+            <a href="#">About</a>
+           
+            <a href="#" class="btn btn-primary">Logout</a>
+        </div>
+    </nav>
+    <div class="main-container">
+        <div class="side-nav">
+    <div class="nav-options">
+
+      
+        <div class="side-header">
+            <img src="assets/image/download.jpg" alt="user">
+            <h3>Jhon Doe</h3>
+            <p>Carpenter • Pro Worker</p>
+        </div>
+
+        <hr>
+
+        <ul>
+            <li><i class="fa-solid fa-house"></i><a href="#">Dashboard</a></li>
+            <li><i class="fa-solid fa-calendar-check"></i><a href="#">Bookings</a></li>
+            <li><i class="fa-solid fa-screwdriver-wrench"></i><a href="#">My Services</a></li>
+            <li><i class="fa-solid fa-money-bill-trend-up"></i><a href="#">Earnings</a></li>
+            <li><i class="fa-solid fa-wallet"></i><a href="#">Wallet</a></li>
+            <li><i class="fa-solid fa-chart-line"></i><a href="#">Analytics</a></li>
+            <li><i class="fa-solid fa-star"></i><a href="#">Reviews</a></li>
+            <li><i class="fa-solid fa-user"></i><a href="#">Profile</a></li>
+            <li><i class="fa-solid fa-toggle-on"></i><a href="#">Availability</a></li>
+            <li><i class="fa-solid fa-crown"></i><a href="#">Subscriptions</a></li>
+            <li><i class="fa-solid fa-circle-question"></i><a href="#">Help & Support</a></li>
+        </ul>
+
+       
+        <div class="side-bottom">
+            <div class="status-box">
+                <span class="dot"></span>
+                <p>Online</p>
+            </div>
+
+            <button class="log">Logout</button>
+        </div>
+
+    </div>
+</div>
+        <div class="container">
+<div class="chat-nav">
+    <button class="back-btn"><h3>Back</h3><i class="fa-sharp fa-solid fa-arrow-left"></i></button>
+    <div class="workker">
+    <img src="assets/image/download.jpg" alt="" class="worker">
+    <div class="Worker-little-about">
+        <h3 class="worker-name">John Doe</h3>
+        <p class="worker-profession">Carpenter</p>
+        <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <span>5.2</span>
+        </div>
+    </div>
+    </div>
+    <img src="assets/image/gpt-image-1.5-high-fidelity_a_mae_this_quality_muc.png" alt=""  class="home">
+    <div class="nav-icons">
+        <i class="fa-solid icon fa-phone"></i>
+        <i class="fa-solid fa-video"></i>
+        <i class="fa-solid icon fa-ellipsis-vertical"></i>
+    </div>
+</div>
+<div class="chat-section">
+    <div class="msg-place" id="text"></div>
+</div>
+
+<div class="document-section">
+    <div class="location doc">
+        <h4>Share Location</h4>
+        <i class="fa-solid icon fa-location-dot"></i>
+    </div>
+    <div class="send-img doc">
+        <h4>Send Photo</h4>
+        <i class="fa-regular icon fa-image"></i>
+    </div>
+    <div class="file doc">
+        <h4>Send Document</h4>
+        <i class="fa-regular icon fa-file"></i>
+    </div>
+</div>
+<div class="message-section">
+    <i class="fa-solid plus add fa-plus"></i>
+    <div class="input">
+        <input type="text" id="msg" placeholder="Type a Message..." class="message">
+        <i onclick="send()" class="fa-solid fa-paper-plane"></i>
+
+    </div>
+</div>
+</div>
+    </div>
+    <footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- LOGO + ABOUT -->
+    <div class="footer-col">
+      <img src="assets/image/logo.png" height="100px" alt="">
+      <p>Your trusted platform to find verified home service professionals anytime, anywhere.</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#">Plumbing</a>
+      <a href="#">Electrician</a>
+      <a href="#">Cleaning</a>
+      <a href="#">AC Repair</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: support@homeassist.com</p>
+      <p>Phone: +92 300 1234567</p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2025 HomeAssist | All Rights Reserved</p>
+  </div>
+
+</footer>
+    <script src="chat.js"></script>
+</body>
+</html>
